@@ -1,7 +1,7 @@
-Welcome to the ActiveProjects wiki! 
+Welcome to the Active Projects wiki! 
 ***
 
-Active Projects are the list of development projects currently on going at the City of Chesterfield, it has four view: one for the public which has list view & gis/map view; another one for our internal use which is editable on both list & map.
+Active Projects are the list of development projects currently on going at the City of Chesterfield, it has four view: one for the public which has read-only list view & gis/map view; another one for our internal use which is editable on both list & map.
 
 ## Public Portal: List view of Active projects
 ![screenshot 2016-06-24 14 28 18](https://cloud.githubusercontent.com/assets/5523584/16348542/c954db08-3a18-11e6-9724-5ca5126ab1df.png)
